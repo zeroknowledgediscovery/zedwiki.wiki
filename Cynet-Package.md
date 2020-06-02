@@ -1,10 +1,10 @@
-# Purpose
+### Purpose
 The Cynet Package performs analysis on **spatio-temporal data**. It allows us to study **weather events** in the US spanning from 2016-2019 using a dataset containing 4 years of recorded weather events (cold, snow, fog, rain, storm) from over 2000 weather stations. 
  
-# Results 
+### Results 
 Current average AUC of 0.76 from the 2079 existing models.
  
-# How?
+### How?
 1. Algorithm input is the log of events.
      * An item of event log is the what, where, when of a weather event.
 3. The event log is preprocessed and converted to a time series which contains location and event type.
